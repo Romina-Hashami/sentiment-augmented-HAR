@@ -1,0 +1,7 @@
+.DS_Store
+*.zip
+__pycache__/
+.ipynb_checkpoints/
+financial_data/
+news_data/
+total_data/
